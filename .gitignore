@@ -1,0 +1,9 @@
+# Build outputs & runtime config
+*.exe
+*.o
+*.obj
+LegionControl.ini
+
+# Legacy / local PowerShell prototype scripts
+*.ps1
+Abrir_LegionControl.bat
